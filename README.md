@@ -29,7 +29,7 @@ It turns "I want to learn X" into a working study program:
 
 ```bash
 # as a plugin marketplace
-claude plugin marketplace add <your-git-url-or-local-path>/course-forge
+claude plugin marketplace add HoangDucHiep/course-forge
 claude plugin install course-forge@course-forge
 ```
 
