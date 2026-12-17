@@ -1,6 +1,9 @@
 {
   "name": "course-forge",
-  "owner": { "name": "HoangDucHiep" },
+  "owner": {
+    "name": "HoangDucHiep"
+  },
+  "description": "Skills to design, teach and adapt complete courses on any subject with Claude.",
   "plugins": [
     {
       "name": "course-forge",
