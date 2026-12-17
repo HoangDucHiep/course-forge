@@ -1,0 +1,8 @@
+{
+  "name": "course-forge",
+  "version": "0.1.0",
+  "description": "Design, teach and adapt complete courses on any subject with Claude: roadmaps, syllabi, lessons (Markdown + Mermaid, optional HTML visuals), exercises, capstone projects, and evidence-based progress tracking with spaced review.",
+  "author": { "name": "HoangDucHiep" },
+  "license": "MIT",
+  "keywords": ["learning", "course", "curriculum", "tutor", "education", "spaced-repetition", "skills"]
+}

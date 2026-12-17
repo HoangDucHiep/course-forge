@@ -1,0 +1,12 @@
+{
+  "name": "course-forge",
+  "owner": { "name": "HoangDucHiep" },
+  "plugins": [
+    {
+      "name": "course-forge",
+      "source": "./",
+      "description": "Design, teach and adapt complete courses on any subject: roadmap → syllabus → lessons → exercises → capstone, with progress and mastery tracking.",
+      "version": "0.1.0"
+    }
+  ]
+}
